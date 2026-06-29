@@ -14,7 +14,6 @@
         color: #f8fafc;
     }
 
-    /* Panel Kaca */
     .card {
         background: rgba(255, 255, 255, 0.03) !important;
         backdrop-filter: blur(25px);
@@ -29,7 +28,6 @@
     .table tbody tr:hover { background: rgba(255, 255, 255, 0.05) !important; }
     td, th { border-color: rgba(255, 255, 255, 0.05) !important; }
 
-    /* Badge */
     .badge-primary { background: var(--accent-blue) !important; color: #020617 !important; }
     .badge-success { background: #10b981 !important; color: white !important; }
 </style>

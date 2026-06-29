@@ -13,8 +13,6 @@
         background: radial-gradient(circle at top right, #1e1b4b, var(--bg-deep)) !important;
         color: #f8fafc;
     }
-
-    /* Panel Kaca */
     .card {
         background: rgba(255, 255, 255, 0.03) !important;
         backdrop-filter: blur(25px);

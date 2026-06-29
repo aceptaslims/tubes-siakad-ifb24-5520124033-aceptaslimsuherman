@@ -13,18 +13,8 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        User::create([
-            'name' => 'Admin',
-            'email' => 'admin@gmail.com',
-            'password' => Hash::make('admin123'),
-            'role' => 'admin',
-        ]);
-
-        User::create([
-            'name' => 'Mahasiswa',
-            'email' => 'mahasiswa@gmail.com',
-            'password' => Hash::make('12345678'),
-            'role' => 'mahasiswa',
-        ]);
+        $this->call([
+        UserSeeder::class,
+    ]);
     }
 }

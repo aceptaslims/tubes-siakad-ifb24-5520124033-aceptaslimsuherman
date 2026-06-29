@@ -14,7 +14,6 @@
         color: #f8fafc;
     }
 
-    /* Panel Kaca Detail */
     .card {
         background: rgba(255, 255, 255, 0.03) !important;
         backdrop-filter: blur(25px);
@@ -29,7 +28,6 @@
         border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
     }
 
-    /* Tabel Detail */
     .table { color: #f8fafc !important; }
     .table th { color: #94a3b8 !important; border-color: rgba(255, 255, 255, 0.05) !important; }
     .table td { border-color: rgba(255, 255, 255, 0.05) !important; }

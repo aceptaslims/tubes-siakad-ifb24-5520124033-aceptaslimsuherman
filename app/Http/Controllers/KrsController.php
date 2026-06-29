@@ -40,8 +40,14 @@ class KrsController extends Controller
         'kode_matakuliah' => 'required'
     ]);
 
+    $npm = auth()->user()->role == 'admin' ? $request->npm : auth()->user()->npm;
+
+    if (!$npm) {
+        return back()->withErrors(['npm' => 'NPM tidak ditemukan atau belum diisi.']);
+    }
+
     Krs::create([
-        'npm' => auth()->user()->npm,
+        'npm' => $npm,
         'kode_matakuliah' => $request->kode_matakuliah
     ]);
 

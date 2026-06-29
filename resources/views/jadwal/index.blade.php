@@ -14,7 +14,6 @@
         color: #f8fafc;
     }
 
-    /* Card sebagai Panel Kaca */
     .card {
         background: rgba(255, 255, 255, 0.03) !important;
         backdrop-filter: blur(25px);
@@ -24,7 +23,6 @@
         box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4) !important;
     }
 
-    /* Tabel yang elegan */
     .table { color: #e2e8f0 !important; }
     .table thead { background: rgba(0, 0, 0, 0.2) !important; }
     .table tbody tr:hover { background: rgba(255, 255, 255, 0.05) !important; }
@@ -32,7 +30,6 @@
     
     td, th { border-color: rgba(255, 255, 255, 0.05) !important; }
 
-    /* Badge & Tombol */
     .badge-primary { background: var(--accent-blue) !important; color: #020617 !important; }
     .badge.bg-info { background: #6366f1 !important; color: white !important; }
     

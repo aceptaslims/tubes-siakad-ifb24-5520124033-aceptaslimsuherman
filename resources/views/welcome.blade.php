@@ -26,7 +26,6 @@
         }
 
         body {
-            /* Latar belakang yang mensimulasikan kedalaman dengan gradien radial */
             background: radial-gradient(circle at 15% 50%, var(--bg-nebula), var(--bg-deep) 40%, var(--bg-ocean));
             min-height: 100vh;
             display: flex;
@@ -38,7 +37,6 @@
             overflow: hidden;
         }
 
-        /* Ornamen cahaya latar belakang untuk menambah kedalaman (depth) */
         body::before {
             content: '';
             position: absolute;
@@ -54,7 +52,6 @@
         }
 
         .card {
-            /* Mekanisme Glassmorphism */
             background: rgba(255, 255, 255, 0.03);
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);

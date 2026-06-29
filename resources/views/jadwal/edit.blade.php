@@ -14,7 +14,6 @@
         color: #f8fafc;
     }
 
-    /* Membran Utama Form */
     .card {
         background: rgba(255, 255, 255, 0.03) !important;
         backdrop-filter: blur(25px);
@@ -29,7 +28,6 @@
         border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
     }
 
-    /* Input & Select */
     .form-control {
         background: rgba(0, 0, 0, 0.3) !important;
         border: 1px solid rgba(255, 255, 255, 0.1) !important;
@@ -46,7 +44,6 @@
 
     label { color: #94a3b8 !important; }
 
-    /* Tombol */
     .btn-success {
         background: linear-gradient(135deg, #059669, #10b981) !important;
         border: none !important;

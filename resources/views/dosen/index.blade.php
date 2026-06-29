@@ -13,7 +13,6 @@
         --text-muted: #94a3b8;
     }
 
-    /* Atmosfer dasar ruangan */
     .content-wrapper {
         background: radial-gradient(circle at top left, var(--bg-nebula), var(--bg-deep) 50%, var(--bg-ocean)) !important;
         position: relative;
@@ -21,7 +20,6 @@
         color: var(--text-main);
     }
 
-    /* Cahaya latar untuk kedalaman spasial */
     .content-wrapper::before {
         content: '';
         position: absolute;
@@ -37,7 +35,6 @@
         pointer-events: none;
     }
 
-    /* Modifikasi Teks Header */
     .content-header h1 {
         color: var(--text-main) !important;
         text-shadow: 0 0 15px rgba(56, 189, 248, 0.3);
@@ -51,7 +48,6 @@
         z-index: 1;
     }
 
-    /* Membran Utama (Card) */
     .card {
         background: rgba(255, 255, 255, 0.02) !important;
         backdrop-filter: blur(20px);
@@ -74,7 +70,6 @@
         letter-spacing: 0.5px;
     }
 
-    /* Sinyal Peringatan/Sukses (Alert) */
     .alert-success {
         background: rgba(16, 185, 129, 0.1) !important;
         border: 1px solid rgba(16, 185, 129, 0.3) !important;
@@ -85,13 +80,11 @@
         z-index: 1;
     }
 
-    /* Matriks Observasi (Tabel) */
     .table {
         color: var(--text-main) !important;
         margin-bottom: 0;
     }
 
-    /* Struktur Grid Transparan */
     .table-bordered th, .table-bordered td {
         border: 1px solid rgba(255, 255, 255, 0.05) !important;
     }
@@ -106,7 +99,6 @@
         letter-spacing: 1px;
     }
 
-    /* Efek Radar saat Kursor Menyapu Baris */
     .table-hover tbody tr {
         transition: background-color 0.3s ease;
     }
@@ -115,12 +107,10 @@
         background-color: rgba(255, 255, 255, 0.05) !important;
     }
 
-    /* Teks Dinamis Tabel */
     .table td.text-dark {
         color: var(--text-main) !important;
     }
 
-    /* Pendaran Lencana (Badge NIDN) */
     .badge.bg-info {
         background: rgba(56, 189, 248, 0.1) !important;
         border: 1px solid rgba(56, 189, 248, 0.3);
@@ -128,7 +118,6 @@
         box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
     }
 
-    /* Instrumen Aksi (Tombol-tombol) */
     .btn-primary {
         background: linear-gradient(135deg, #0284c7, #3b82f6) !important;
         border: none !important;
@@ -140,14 +129,12 @@
         box-shadow: 0 6px 20px rgba(59, 130, 246, 0.5);
     }
 
-    /* Rekayasa Tombol Outline Menjadi Kaca Berpendar */
     .btn-outline-info, .btn-outline-warning, .btn-outline-danger {
         background: rgba(0, 0, 0, 0.2) !important;
         transition: all 0.3s ease;
         backdrop-filter: blur(5px);
     }
 
-    /* Tombol Detail (Mata - Biru) */
     .btn-outline-info {
         border: 1px solid rgba(56, 189, 248, 0.3) !important;
         color: #38bdf8 !important;
@@ -157,7 +144,6 @@
         box-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
     }
 
-    /* Tombol Edit (Kuning/Amber) */
     .btn-outline-warning {
         border: 1px solid rgba(245, 158, 11, 0.3) !important;
         color: #f59e0b !important;
@@ -167,7 +153,6 @@
         box-shadow: 0 0 15px rgba(245, 158, 11, 0.4);
     }
 
-    /* Tombol Hapus (Merah) */
     .btn-outline-danger {
         border: 1px solid rgba(239, 68, 68, 0.3) !important;
         color: #ef4444 !important;

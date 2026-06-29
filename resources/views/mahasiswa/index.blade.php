@@ -14,7 +14,6 @@
         color: #f8fafc;
     }
 
-    /* Panel Kaca */
     .card {
         background: rgba(255, 255, 255, 0.03) !important;
         backdrop-filter: blur(25px);
@@ -28,8 +27,6 @@
     .table thead { background: rgba(0, 0, 0, 0.2) !important; }
     .table tbody tr:hover { background: rgba(255, 255, 255, 0.05) !important; }
     td, th { border-color: rgba(255, 255, 255, 0.05) !important; }
-
-    /* Button & Badge */
     .btn-primary { background: var(--accent-blue) !important; border: none !important; color: #020617 !important; font-weight: bold; }
     .badge-secondary { background: rgba(255, 255, 255, 0.1) !important; color: #cbd5e1 !important; }
     .btn-outline-info { border-color: var(--accent-blue); color: var(--accent-blue); }

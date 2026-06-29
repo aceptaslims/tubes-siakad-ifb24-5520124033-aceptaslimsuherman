@@ -13,14 +13,14 @@ class UserSeeder extends Seeder
         User::create([
             'name' => 'Admin',
             'email' => 'admin@gmail.com',
-            'password' => Hash::make('admin123'),
+            'password' => Hash::make('admin'),
             'role' => 'admin'
         ]);
 
         User::create([
             'name' => 'Mahasiswa',
             'email' => 'mahasiswa@gmail.com',
-            'password' => Hash::make('12345678'),
+            'password' => Hash::make('mahasiswa'),
             'role' => 'mahasiswa'
         ]);
     }

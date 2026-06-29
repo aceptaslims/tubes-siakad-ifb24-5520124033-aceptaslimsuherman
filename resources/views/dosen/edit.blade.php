@@ -13,7 +13,6 @@
         --text-muted: #94a3b8;
     }
 
-    /* Mengubah atmosfer dasar lingkungan */
     .content-wrapper {
         background: radial-gradient(circle at top right, var(--bg-nebula), var(--bg-deep) 60%, var(--bg-ocean)) !important;
         position: relative;
@@ -21,7 +20,6 @@
         color: var(--text-main);
     }
 
-    /* Anomali cahaya kosmik */
     .content-wrapper::before {
         content: '';
         position: absolute;
@@ -37,21 +35,20 @@
         pointer-events: none;
     }
 
-    /* Judul Header */
     .content-header h1 {
         color: var(--text-main) !important;
         font-weight: 600;
-        text-shadow: 0 0 20px rgba(245, 158, 11, 0.3); /* Pendaran oranye halus */
+        text-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
         position: relative;
         z-index: 1;
     }
 
     .content-header h1 i {
-        color: #f59e0b; /* Warna ikon menyesuaikan mode edit */
+        color: #f59e0b;
         margin-right: 10px;
     }
 
-    /* Mekanisme Membran Kaca (Card) */
+
     .card {
         background: rgba(255, 255, 255, 0.03) !important;
         backdrop-filter: blur(15px);
@@ -64,7 +61,6 @@
         overflow: hidden;
     }
 
-    /* Melucuti garis warna tebal bawaan AdminLTE */
     .card-warning.card-outline, .card-warning {
         border-top: none !important;
     }

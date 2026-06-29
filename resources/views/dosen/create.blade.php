@@ -13,7 +13,6 @@
         --text-muted: #94a3b8;
     }
 
-    /* Mengubah atmosfer dasar lingkungan (background) */
     .content-wrapper {
         background: radial-gradient(circle at top right, var(--bg-nebula), var(--bg-deep) 60%, var(--bg-ocean)) !important;
         position: relative;
@@ -21,7 +20,6 @@
         color: var(--text-main);
     }
 
-    /* Anomali cahaya kosmik */
     .content-wrapper::before {
         content: '';
         position: absolute;
@@ -37,7 +35,6 @@
         pointer-events: none;
     }
 
-    /* Judul Header */
     .content-header h1 {
         color: var(--text-main) !important;
         font-weight: 600;
@@ -51,9 +48,6 @@
         margin-right: 10px;
     }
 
-    /* Mekanisme Membran Kaca (Card) 
-       Mengubah cangkang solid menjadi lapisan transparan 
-    */
     .card {
         background: rgba(255, 255, 255, 0.03) !important;
         backdrop-filter: blur(15px);
@@ -66,7 +60,6 @@
         overflow: hidden;
     }
 
-    /* Melucuti garis warna tebal bawaan AdminLTE (.card-primary) */
     .card-primary.card-outline, .card-primary {
         border-top: none !important;
     }
@@ -92,9 +85,6 @@
         background: rgba(0, 0, 0, 0.1) !important;
     }
 
-    /* Mekanisme Reseptor Input 
-       Kolom input beristirahat dalam gelap, bereaksi saat disentuh
-    */
     label {
         color: var(--text-muted);
         font-weight: 500;
@@ -115,15 +105,12 @@
         color: rgba(255, 255, 255, 0.2) !important;
     }
 
-    /* Bioluminesensi buatan: Menyala saat mendapat fokus (kursor aktif) */
     .form-control:focus {
         border-color: #38bdf8 !important;
         box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15) !important;
         background: rgba(0, 0, 0, 0.4) !important;
     }
 
-    /* Katalisator Interaksi (Tombol) 
-    */
     .btn {
         border-radius: 10px;
         font-weight: 600;

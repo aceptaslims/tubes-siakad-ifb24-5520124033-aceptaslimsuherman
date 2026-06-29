@@ -32,8 +32,6 @@
 @stop
 
 @section('content')
-
-{{-- Pastikan @if ini ada di dalam @section('content') --}}
 @if(session('success'))
 <div class="alert alert-success border-0" style="background: rgba(16, 185, 129, 0.2); color: #34d399;">
     {{ session('success') }}

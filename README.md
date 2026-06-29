@@ -42,7 +42,7 @@ Struktur direktori untuk gambar screenshot halaman aplikasi:
 
 ## d. Link Hosting
 Aplikasi dapat diakses dengan URL berikut:
-* **URL Aplikasi:** []()
+* **URL Aplikasi:** [https://tubes-siakad-aceptaslims-5520124033-rejoicing-production-6ac0.up.railway.app/](https://tubes-siakad-aceptaslims-5520124033-rejoicing-production-6ac0.up.railway.app/)
 
 ## e. Akun Untuk Tes
 Role admin:
@@ -51,4 +51,4 @@ sandi : admin
 
 Role mahasiswa:
 mahasiswa@gmail.com
-sandi : admin
+sandi : mahasiswa
